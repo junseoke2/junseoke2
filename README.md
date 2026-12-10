@@ -1,16 +1,30 @@
-## Hi there 👋
+# 박준석
 
-<!--
-**junseoke2/junseoke2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+웹 화면과 서버를 개발하고, 데이터와 AI 기능을 서비스에 연결하는 일을 해왔습니다.
+사용자가 필요한 정보를 편하게 이용할 수 있는 서비스를 만들고 싶습니다.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### CoA · 교육 과정 안내 챗봇
+
+- 교육 문서를 검색해 질문에 답변하는 AI 상담 챗봇
+- 기획부터 개발, 배포, 운영까지 담당
+- RAG 답변 기능과 사용자·관리자 화면 구현
+
+### LMS · 학습관리시스템
+
+- 수강생·강사·멘토·운영자 화면과 수강역량증명서 구현
+- 학습 데이터 기반 역량 점수 산정 및 AI 분석 기능 개발
+- Figma 디자인을 바탕으로 화면 구현 및 공통 UI 컴포넌트 정리 참여
+
+### HARI · AI 가상 인플루언서 서비스
+
+- 사용자 화면과 관리자 대시보드 구현
+
+## Stack
+
+Python · React · TypeScript · FastAPI · Django · SQL · RAG · Docker
+
+## Contact
+
+이메일: eric676392@gmail.com
